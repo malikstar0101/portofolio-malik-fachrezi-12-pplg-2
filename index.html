@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="vibrant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Portofolioku</title>
+  <meta name="description" content="Portofolio pribadi menampilkan 3 projek website interaktif, 2 projek game kreatif, prestasi, serta biodata singkat.">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Animated Shapes -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="navBrandLogo">
+        <span class="logo-badge">⚡</span>
+        <span class="logo-text">Portofolio<span class="text-accent">.Ku</span></span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="#hero" class="nav-link active">Beranda</a></li>
+            <li><a href="#about" class="nav-link">Biodata</a></li>
+            <li><a href="#achievements" class="nav-link">Prestasi</a></li>
+            <li><a href="#projects" class="nav-link">Projek</a></li>
+            <li><a href="#contact" class="nav-link nav-link-cta">Kontak ✉️</a></li>
+          </ul>
+        </nav>
+
+        <!-- Audio & Theme Palette Controls (inside navbar, zero overlap) -->
+        <div class="quick-controls" aria-label="Pengaturan Tema & Audio">
+          <button id="soundToggle" class="control-btn" title="Aktifkan/Matikan Suara Klik" aria-label="Toggle sound effects">
+            <i class="fa-solid fa-volume-high"></i>
+            <span class="btn-tooltip">Sound: ON</span>
+          </button>
+
+          <div class="palette-picker-wrapper">
+            <button id="paletteToggle" class="control-btn" title="Ganti Palet Warna" aria-label="Pilih Palet Warna">
+              <i class="fa-solid fa-palette"></i>
+              <span class="btn-tooltip">Ganti Tema Warna</span>
+            </button>
+            <div class="palette-dropdown" id="paletteDropdown">
+              <p class="dropdown-title">Pilih Vibe Warna</p>
+              <div class="palette-options">
+                <button class="palette-opt active" data-palette="vibrant">
+                  <span class="color-dot" style="background: linear-gradient(135deg, #FF3366, #FFD23F, #05D9E8)"></span>
+                  <span>Pop Electric</span>
+                </button>
+                <button class="palette-opt" data-palette="cyber">
+                  <span class="color-dot" style="background: linear-gradient(135deg, #00FFCC, #7928CA, #FF0080)"></span>
+                  <span>Cyber Neon</span>
+                </button>
+                <button class="palette-opt" data-palette="sunset">
+                  <span class="color-dot" style="background: linear-gradient(135deg, #FF6B6B, #FFA07A, #4ECDC4)"></span>
+                  <span>Sunset Glow</span>
+                </button>
+                <button class="palette-opt" data-palette="retro">
+                  <span class="color-dot" style="background: linear-gradient(135deg, #06D6A0, #FFD166, #118AB2)"></span>
+                  <span>Retro Pastel</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu Navigasi">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="pill-dot"></span>
+            <span id="heroStatusBadge">Terbuka untuk Kolaborasi & Projek</span>
+          </div>
+
+          <h1 class="hero-title" id="heroHeadline">
+            Membangun <span class="highlight-text">Website Interaktif</span> & <span class="highlight-accent">Game Kreatif</span> yang Berkesan.
+          </h1>
+
+          <p class="hero-subtitle" id="heroSubtitle">
+            Halo! Saya seorang pengembang web dan pembuat game yang antusias merancang antarmuka modern, responsif, dan pengalaman bermain yang seru.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary pulse-btn">
+              <span>Lihat 5 Projek Pilihan</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#achievements" class="btn btn-secondary">
+              <i class="fa-solid fa-trophy"></i>
+              <span>Lihat Prestasi</span>
+            </a>
+            <a href="#about" class="btn btn-outline">
+              <i class="fa-regular fa-id-card"></i>
+              <span>Biodata Singkat</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-num" id="statWebCount" data-count="3">0</span><span class="stat-plus">🌐</span>
+              <span class="stat-label">Projek Website</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" id="statGameCount" data-count="2">0</span><span class="stat-plus">🎮</span>
+              <span class="stat-label">Projek Game</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" id="statAchieveCount" data-count="4">0</span><span class="stat-plus">🏆</span>
+              <span class="stat-label">Prestasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card" id="avatarCard">
+            <div class="avatar-wrapper">
+              <div class="avatar-frame">
+                <img src="WhatsApp Image 2026-11-26 at 23.14.16.jpeg" alt="Foto Profil" class="avatar-img" id="heroAvatarImg">
+                <div class="status-indicator">
+                  <span class="status-pulse"></span>
+                  Online
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Sticker Badges -->
+            <div class="floating-badge badge-js" style="--delay: 0s;">
+              <i class="fa-solid fa-globe"></i>
+              <span>3 Projek Website</span>
+            </div>
+            <div class="floating-badge badge-design" style="--delay: 1.4s;">
+              <i class="fa-solid fa-gamepad"></i>
+              <span>2 Projek Game</span>
+            </div>
+            <div class="floating-badge badge-code" style="--delay: 2.8s;">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>UI/UX Interaktif</span>
+            </div>
+            <div class="floating-badge badge-java" style="--delay: 4.2s;">
+              <i class="fa-solid fa-trophy"></i>
+              <span>Prestasi Pilihan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scrolling Marquee Tape -->
+      <div class="marquee-bar">
+        <div class="marquee-track">
+          <span>🌐 3 PROJEK WEBSITE</span>
+          <span>✦</span>
+          <span>🎮 2 PROJEK GAME</span>
+          <span>✦</span>
+          <span>🎨 UI/UX INTERAKTIF</span>
+          <span>✦</span>
+          <span>🏆 PRESTASI & PENGHARGAAN</span>
+          <span>✦</span>
+          <span>🪪 BIODATA SINGKAT</span>
+          <span>✦</span>
+          <span>🌐 3 PROJEK WEBSITE</span>
+          <span>✦</span>
+          <span>🎮 2 PROJEK GAME</span>
+          <span>✦</span>
+          <span>🎨 UI/UX INTERAKTIF</span>
+          <span>✦</span>
+          <span>🏆 PRESTASI & PENGHARGAAN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIODATA SINGKAT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">🪪 TENTANG SAYA</span>
+          <h2 class="section-title">Biodata Singkat</h2>
+          <p class="section-desc">Ringkasan profil, latar belakang, dan fokus karya di bidang pengembangan website dan game.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Biodata Card -->
+          <div class="bio-card card-pop">
+            <div class="bio-card-header">
+              <div class="window-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="bio-badge">biodata.json</span>
+            </div>
+            <div class="bio-card-body">
+              <div class="bio-avatar-mini">
+                <img src="WhatsApp Image 2026-11-26 at 23.14.16.jpeg" alt="Thumbnail Profil" id="bioAvatarImg">
+                <div>
+                  <h3 class="bio-name" id="bioName">Nama Lengkap Kamu</h3>
+                  <p class="bio-role" id="bioRole">Web & Game Developer</p>
+                </div>
+              </div>
+
+              <div class="bio-info-list">
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-location-dot"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Domisili</span>
+                    <span class="bio-val" id="bioDomisili">Indonesia</span>
+                  </div>
+                </div>
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Pendidikan</span>
+                    <span class="bio-val" id="bioPendidikan">S1 Teknik Informatika / Pelajar</span>
+                  </div>
+                </div>
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Email</span>
+                    <span class="bio-val" id="bioEmailText">emailkamu@example.com</span>
+                  </div>
+                  <button class="copy-btn" id="copyEmailBtn" title="Salin Email" aria-label="Salin Email">
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-bullseye"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Fokus Utama</span>
+                    <span class="bio-val" id="bioFokus">Website Modern & Game Development</span>
+                  </div>
+                </div>
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-language"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Bahasa</span>
+                    <span class="bio-val" id="bioBahasa">Indonesia, Inggris</span>
+                  </div>
+                </div>
+                <div class="bio-item">
+                  <div class="bio-icon"><i class="fa-solid fa-briefcase"></i></div>
+                  <div class="bio-text">
+                    <span class="bio-label">Status</span>
+                    <span class="bio-val"><span class="badge-status" id="bioStatus">Terbuka untuk Kolaborasi & Projek</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ringkasan Cerita & Poin Fokus -->
+          <div class="about-cards-col">
+            <div class="story-box card-pop">
+              <h3 class="story-title">
+                <span class="icon-bubble">💡</span> Ringkasan Profil & Cara Kerja
+              </h3>
+              <p id="bioTentangSaya">
+                Saya menyukai proses menggabungkan desain UI/UX yang bersih dan penuh warna dengan logika pemrograman yang rapi.
+              </p>
+            </div>
+
+            <div class="facts-grid" id="bioHighlightsGrid">
+              <!-- Diisi otomatis dari portfolio-data.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESTASI / ACHIEVEMENTS SECTION -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">🏆 JEJAK PRESTASI</span>
+          <h2 class="section-title">Prestasi & Penghargaan</h2>
+          <p class="section-desc">Kumpulan pencapaian dari kompetisi, sertifikasi, dan penghargaan karya digital.</p>
+        </div>
+
+        <div class="filter-wrapper">
+          <div class="filter-group" id="achieveFilters">
+            <button class="filter-btn active" data-filter="all">Semua Prestasi</button>
+            <button class="filter-btn" data-filter="kompetisi">Kompetisi</button>
+            <button class="filter-btn" data-filter="sertifikasi">Sertifikasi</button>
+            <button class="filter-btn" data-filter="penghargaan">Penghargaan</button>
+          </div>
+        </div>
+
+        <div class="achieve-grid" id="achieveGrid">
+          <!-- Diisi otomatis dari portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJEK PILIHAN (5 PROJEK: 3 WEBSITE + 2 GAME) -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">🚀 GALERI KARYA PILIHAN</span>
+          <h2 class="section-title">5 Projek Terbaik Saya</h2>
+          <p class="section-desc">
+            Terdiri dari <strong>3 Projek Website</strong> (dilengkapi pratinjau tampilan & tombol langsung menuju website) serta <strong>2 Projek Game</strong> (dengan gambar pratinjau & keterangan lengkap).
+          </p>
+        </div>
+
+        <!-- Ringkasan Jenis Projek & Filter -->
+        <div class="filter-wrapper">
+          <div class="filter-group" id="projectFilters">
+            <button class="filter-btn active" data-filter="all">
+              Semua Projek <span class="filter-count" id="countAll">5</span>
+            </button>
+            <button class="filter-btn" data-filter="website">
+              <i class="fa-solid fa-globe"></i> Website <span class="filter-count" id="countWebsite">3</span>
+            </button>
+            <button class="filter-btn" data-filter="game">
+              <i class="fa-solid fa-gamepad"></i> Game <span class="filter-count" id="countGame">2</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project Grid (3 Website + 2 Game) -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Diisi otomatis dari portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">📬 MARI TERHUBUNG</span>
+          <h2 class="section-title">Tertarik Berkolaborasi?</h2>
+          <p class="section-desc">Silakan hubungi saya untuk diskusi projek website, pengembangan game, atau kolaborasi kreatif lainnya.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card card-pop">
+            <h3 class="contact-card-title">Kontak Langsung</h3>
+            <p class="contact-card-sub">Klik salah satu jalur komunikasi di bawah untuk terhubung langsung.</p>
+
+            <div class="contact-channels">
+              <a href="mailto:emailkamu@example.com" class="channel-item" id="contactEmailLink">
+                <div class="channel-icon red"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="channel-label">Email</span>
+                  <span class="channel-val" id="contactEmailVal">emailkamu@example.com</span>
+                </div>
+              </a>
+
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="channel-item" id="contactWaLink">
+                <div class="channel-icon green"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="channel-label">WhatsApp</span>
+                  <span class="channel-val" id="contactWaVal">+62 812-3456-7890</span>
+                </div>
+              </a>
+
+              <div class="channel-item">
+                <div class="channel-icon blue"><i class="fa-solid fa-location-arrow"></i></div>
+                <div>
+                  <span class="channel-label">Domisili</span>
+                  <span class="channel-val" id="contactDomisiliVal">Indonesia</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links-wrapper">
+              <p class="social-title">Temukan Saya di:</p>
+              <div class="social-icons" id="socialIconsList">
+                <!-- Diisi otomatis dari portfolio-data.js -->
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card card-pop">
+            <h3 class="contact-card-title">Kirim Pesan Cepat</h3>
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nameInput">Nama Lengkap <span class="required">*</span></label>
+                  <input type="text" id="nameInput" class="form-control" placeholder="Nama Anda" required>
+                  <span class="form-error">Silakan masukkan nama Anda</span>
+                </div>
+                <div class="form-group">
+                  <label for="emailInput">Alamat Email <span class="required">*</span></label>
+                  <input type="email" id="emailInput" class="form-control" placeholder="nama@email.com" required>
+                  <span class="form-error">Masukkan alamat email yang valid</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subjectInput">Topik <span class="required">*</span></label>
+                <select id="subjectInput" class="form-control" required>
+                  <option value="" disabled selected>Pilih topik pesan...</option>
+                  <option value="Pembuatan Website">Pembuatan / Kolaborasi Website</option>
+                  <option value="Pengembangan Game">Diskusi Projek Game</option>
+                  <option value="Tawaran Kerja / Freelance">Tawaran Kerja / Freelance</option>
+                  <option value="Lainnya">Sapaan / Lainnya</option>
+                </select>
+                <span class="form-error">Pilih topik yang sesuai</span>
+              </div>
+
+              <div class="form-group">
+                <label for="messageInput">Pesan Anda <span class="required">*</span></label>
+                <textarea id="messageInput" rows="5" class="form-control" placeholder="Tulis pesan atau detail kolaborasi yang Anda rencanakan..." required></textarea>
+                <span class="form-error">Pesan minimal 10 karakter</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitFormBtn">
+                <span class="btn-text">Kirim Pesan 🚀</span>
+                <span class="spinner" style="display: none;"><i class="fa-solid fa-spinner fa-spin"></i></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo" id="footerBrandLogo">⚡ Portofolio<span class="text-accent">.Ku</span></a>
+        <p class="footer-tagline">Showcase 3 Projek Website, 2 Projek Game, Prestasi & Biodata Singkat.</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#hero">Beranda</a>
+        <a href="#about">Biodata</a>
+        <a href="#achievements">Prestasi</a>
+        <a href="#projects">Projek</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footerCopyright">&copy; 2026 Portofolio Pribadi. Dibuat dengan penuh kreativitas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top" title="Kembali ke Atas" aria-label="Kembali ke atas halaman">
+    <i class="fa-solid fa-rocket"></i>
+  </button>
+
+  <!-- INTERACTIVE PROJECT MODAL (WEBSITE LIVE PREVIEW / GAME GALLERY & KETERANGAN) -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card card-pop">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Tutup Jendela Pratinjau">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="modalBody">
+        <!-- Konten modal dirender dinamis oleh script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Data Portofolio (Edit manual di file ini) -->
+  <script src="portfolio-data.js"></script>
+  <!-- Logika Interaktif -->
+  <script src="script.js"></script>
+</body>
+</html>

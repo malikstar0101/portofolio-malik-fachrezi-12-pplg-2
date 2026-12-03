@@ -1,0 +1,140 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+
+
+.hero {
+    background: url(winter-mountain-snow-4k-01-1593x896.jpg);
+    height: 100vh;
+    position: relative;
+    text-align: center;
+    color: white;
+    background-size: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 900px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 20px;
+}
+
+nav ul li{
+  margin: 0 15px;
+}
+
+nav ul li a {
+   text-decoration: none;
+   color: white;
+   font-weight: 500;     
+}
+
+
+
+
+
+.moon {
+    padding: 60px 10%;
+}
+
+.flex {
+    display: flex;
+    gap: 100px;
+}
+
+.left img {
+    border-radius: 20px;
+}
+
+.right a {
+    color: skyblue;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.flex-2 {
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+}
+
+h4 {
+    gap: 50px;
+    border-bottom : lightblue solid 2px;
+    text-align: center;
+}               
+
+.nama {                                                                                                                                   
+    color: lightskyblue;           
+}                                                                                                  
+
+span {
+    color: lightskyblue;
+}                                                                  
+.text {
+    font-family: sans-serif ;
+}
+
+
+
+.services {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+.services h2{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.flex-3 {
+    display: flex;
+    gap: 20px;
+}
+
+.box{
+    padding: 60px 10%;
+}
+
+.work{
+    text-align: center;
+}
+
+.flex-4{
+    display: flex;
+    gap: 20px;
+}
+
+.link a {
+    margin: 20px;
+    text-decoration: none;
+    color: black;
+    border-bottom: lightskyblue solid 2px;
+}
+
+.flex-4 img {
+    border-radius: 12px;
+}
